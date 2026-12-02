@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniTube</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">MiniTube</a>
+    <div class="search">
+      <input id="searchInput" type="text" placeholder="Cari video atau foto...">
+      <button id="searchBtn">Cari</button>
+    </div>
+    <a class="upload-btn" href="upload.html">+ Upload</a>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>MiniTube</h1>
+      <p>Website sederhana untuk menampilkan dan berbagi video serta foto.</p>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Video</h2>
+        <span id="videoCount"></span>
+      </div>
+      <div id="videoGrid" class="video-grid"></div>
+      <div id="videoEmpty" class="empty hidden">Belum ada video.</div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Foto</h2>
+        <span id="photoCount"></span>
+      </div>
+      <div id="photoGrid" class="photo-grid"></div>
+      <div id="photoEmpty" class="empty hidden">Belum ada foto.</div>
+    </section>
+  </main>
+
+  <footer>MiniTube — versi sederhana</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

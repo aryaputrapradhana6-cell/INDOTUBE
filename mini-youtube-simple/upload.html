@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload - MiniTube</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">MiniTube</a>
+    <div></div>
+    <a class="upload-btn secondary" href="index.html">Beranda</a>
+  </header>
+
+  <main class="container narrow">
+    <div class="card">
+      <h1>Upload Media</h1>
+      <p class="muted">Pilih video atau foto dari komputer.</p>
+
+      <label>Judul</label>
+      <input id="titleInput" type="text" placeholder="Contoh: Robot berjalan">
+
+      <label>Deskripsi</label>
+      <textarea id="descriptionInput" rows="4" placeholder="Deskripsi singkat..."></textarea>
+
+      <label>File</label>
+      <input id="fileInput" type="file" accept="video/*,image/*">
+
+      <button id="saveBtn" class="primary">Tambahkan ke MiniTube</button>
+      <p id="uploadStatus" class="status"></p>
+
+      <div class="note">
+        <strong>Catatan:</strong> Karena versi ini tanpa backend, browser tidak dapat
+        memindahkan file ke folder <code>videos/</code> atau <code>photos/</code> secara otomatis.
+        Untuk demo, data yang dipilih disimpan di browser menggunakan IndexedDB.
+      </div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
