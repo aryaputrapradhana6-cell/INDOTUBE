@@ -1,0 +1,5 @@
+window.addEventListener('DOMContentLoaded',()=>{
+ const form=document.querySelector('#upload-form');const type=document.querySelector('#type');const file=document.querySelector('#media');const status=document.querySelector('#status');const bar=document.querySelector('#bar');const progress=document.querySelector('#progress');
+ function updateAccept(){file.accept=type.value==='video'?'video/*':'image/*'} updateAccept();type.addEventListener('change',updateAccept);
+ form.addEventListener('submit',e=>{e.preventDefault();status.textContent='Mengunggah...';progress.style.display='block';const fd=new FormData(form);const xhr=new XMLHttpRequest();xhr.open('POST','/api/upload');xhr.upload.onprogress=e=>{if(e.lengthComputable)bar.style.width=`${Math.round(e.loaded/e.total*100)}%`};xhr.onload=()=>{try{const d=JSON.parse(xhr.responseText);if(xhr.status>=200&&xhr.status<300){status.textContent='Upload berhasil. Mengalihkan...';location.href=type.value==='video'?`/watch/${d.id}`:'/photos.html'}else throw new Error(d.error)}catch(err){status.textContent=err.message;}};xhr.onerror=()=>status.textContent='Upload gagal.';xhr.send(fd)});
+});

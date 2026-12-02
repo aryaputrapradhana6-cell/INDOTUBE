@@ -1,0 +1,8 @@
+{
+  "name": "mini-youtube",
+  "version": "1.0.0",
+  "description": "Simple video and photo sharing website",
+  "main": "server/server.js",
+  "scripts": {"start": "node server/server.js", "dev": "node --watch server/server.js"},
+  "dependencies": {"better-sqlite3": "^11.10.0", "express": "^5.1.0", "multer": "^2.0.2"}
+}
